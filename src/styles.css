@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #07080d;
+  --color-bg-deep: #0c0e16;
+  --color-paper: #12141c;
+  --color-elevated: #181b26;
+  --color-line: #2a2e3d;
+  --color-ink: #f4f1ea;
+  --color-muted: #b7b1a8;
+  --color-faint: #7d786f;
+  --color-brass: #e7b15a;
+  --color-brass-deep: #f0cb86;
+  --color-forest: #07080d;
+  --color-cream: #07080d;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-display: "Syne", system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  body {
+    background: #07080d;
+    color: #f4f1ea;
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    background-image:
+      radial-gradient(900px 520px at 12% -10%, rgba(46, 62, 92, 0.55), transparent 60%),
+      radial-gradient(700px 480px at 100% 0%, rgba(92, 58, 32, 0.28), transparent 55%),
+      radial-gradient(800px 500px at 70% 110%, rgba(24, 48, 46, 0.35), transparent 60%);
+    background-size: 140% 140%;
+    animation: dusk-shift 22s ease-in-out infinite alternate;
+  }
+  @keyframes dusk-shift {
+    0% { background-position: 0% 0%, 100% 0%, 40% 100%; }
+    100% { background-position: 30% 20%, 70% 10%, 80% 80%; }
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 0.98;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility container-page {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}

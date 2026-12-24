@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Fynivix — Product engineering",
+      "hasCanvas": false,
+      "bodyTextLen": 2740,
+      "bodyTextHash": "fc8bb4d9ea340b75b755d32c1cdd72946a2ef33c02041bc440b50829c08f27ac",
+      "bodyTextPrefix": "NL Northline Home Company Solutions Products Industries Resource",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "C:\\Users\\dd113\\OneDrive\\Desktop\\E_commerce\\F1\\ivory-cliff-acorn-star\\screenshots\\app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Fynivix — Product engineering",
+      "hasCanvas": false,
+      "bodyTextLen": 2649,
+      "bodyTextHash": "eb45c4f0a8adc7edb33a8f3db18fde5f426ca862363c16c3399ffe51bd2d87e7",
+      "bodyTextPrefix": "NL Northline INNOVATION / ENGINEERING / INTELLIGENCE WE ENGINEER",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "C:\\Users\\dd113\\OneDrive\\Desktop\\E_commerce\\F1\\ivory-cliff-acorn-star\\screenshots\\app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND NOTE: no custom public/og.jpg — the platform will serve the og.grok.me placeholder. Custom cards are the default for games of every kind (DOM board/word games included), whimsical apps, creative tools, and brand-forward pages — only plain utilities (converters, CRUD trackers, admin dashboards) keep the placeholder. If this app is not a plain utility, finish the brand-asset pass per \\workspace\\.grok\\skills\\og\\SKILL.md."
+  ],
+  "authWarnings": [],
+  "verdictFile": "C:\\Users\\dd113\\OneDrive\\Desktop\\E_commerce\\F1\\ivory-cliff-acorn-star\\screenshots\\app-builder-preview.json"
+}
