@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 node_modules/
 .project_id
 .github_repo
 .env
 .env.*
+=======
+node_modules/
+.project_id
+.github_repo
+.env
+.env.*
+>>>>>>> ecabb22d808703606ff1468d9126fcb2549ccdc1

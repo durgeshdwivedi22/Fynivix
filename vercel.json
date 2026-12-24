@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 {
   "installCommand": "npm install --omit=dev --no-audit --no-fund"
 }
+=======
+{
+  "installCommand": "npm install --omit=dev --no-audit --no-fund"
+}
+>>>>>>> ecabb22d808703606ff1468d9126fcb2549ccdc1

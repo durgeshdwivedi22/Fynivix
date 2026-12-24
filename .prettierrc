@@ -1,6 +1,15 @@
+<<<<<<< HEAD
 {
   "semi": true,
   "singleQuote": false,
   "trailingComma": "all",
   "printWidth": 100
 }
+=======
+{
+  "semi": true,
+  "singleQuote": false,
+  "trailingComma": "all",
+  "printWidth": 100
+}
+>>>>>>> ecabb22d808703606ff1468d9126fcb2549ccdc1
